@@ -1,0 +1,9 @@
+[package]
+name = "hexd-rs"
+version = "0.1.0"
+edition = "2021"
+authors = ["Noah Bishop"]
+description = "Hex dump viewer with offsets and an ascii gutter"
+license = "MIT"
+
+[dependencies]
